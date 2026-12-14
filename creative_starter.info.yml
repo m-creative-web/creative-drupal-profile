@@ -46,11 +46,9 @@ install:
   - redirect
   - redirect_404
   - sdc_component_library
-  - search
   - simple_sitemap
   - system
   - taxonomy
-  - telephone
   - text
   - token
   - twig_tweak
@@ -67,6 +65,5 @@ dependencies:
   - views
 
 themes:
-  - claro
-  - stable9
+  - default_admin
   - creative
