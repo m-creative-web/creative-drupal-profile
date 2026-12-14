@@ -37,6 +37,7 @@ install:
   - node
   - openid_connect
   - options
+  - pantheon_advanced_page_cache
   - pantheon_secrets
   - path
   - path_alias
@@ -44,6 +45,7 @@ install:
   - pathauto
   - redirect
   - redirect_404
+  - sdc_component_library
   - search
   - simple_sitemap
   - system
